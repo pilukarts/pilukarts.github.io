@@ -26,6 +26,9 @@ body{background:radial-gradient(ellipse at 50% 80%,#8446d8 0%,#412078 47%,#1c123
 
 /* Strong contrast for word-rack letters. */
 .word-rack .tile{color:#a31524;background:linear-gradient(#fff0a2,#ffd05a);text-shadow:none}.word-rack .tile.missing{color:#a31524;background:#fff4bc}.word-rack .tile.matched{color:#a31524;background:linear-gradient(#fff0a2,#ffd05a)}
+
+/* English word-rack palette follows the selected language. */
+html[lang="en"] .word-rack .tile,html[lang="en"] .word-rack .tile.matched{color:#153b8a;background:linear-gradient(#ffffff,#edf2ff);border-color:#9baed9}html[lang="en"] .word-rack .tile.missing{color:#153b8a;background:#ffffff;border-color:#7188ba}
 </style></head><body>
 <header><div class="brand">words of life<span aria-hidden="true" style="color:#e24b9a"> ✳</span><small id="tagline"></small></div><label><span class="language-label" id="languageLabel">Idioma / Language</span><select id="language" aria-labelledby="languageLabel"><option value="es">Español</option><option value="en">English</option></select></label></header>
 <main><div class="intro"><div><div class="eyebrow" id="eyebrow"></div><h1 id="headline"></h1><p id="intro"></p></div><span class="badge" id="badge"></span></div>
