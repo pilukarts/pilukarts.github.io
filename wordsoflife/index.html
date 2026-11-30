@@ -23,6 +23,9 @@ body{background:radial-gradient(ellipse at 50% 80%,#8446d8 0%,#412078 47%,#1c123
 @media(max-width:600px){header{padding:10px 14px;border-radius:22px}.brand{font-size:22px}main{padding:14px 12px 20px}.layout{display:flex;gap:18px}.game{order:0}.help{order:1;width:100%}.levels{order:2;width:100%}.levels h2{margin-bottom:10px}.level-grid{grid-template-columns:repeat(10,1fr)}.levels .rule,.levels #scoreLabel,.levels #score{display:inline-block;margin:12px 8px 0 0}.levels .rule{display:none}.levels #scoreLabel{font-size:13px}.levels #score{font-size:22px}canvas{height:auto;width:100%;max-height:none;min-height:0}.tile{width:38px;height:44px;font-size:25px}.word-rack{gap:5px}.word-clue{font-size:17px}.phrase{min-height:0;padding:22px 12px}.word-orb{padding:13px 10px}.message{font-size:14px}}
 
 .tile{color:#20234f}canvas{height:min(430px,calc(100dvh - 390px))}@media(max-width:600px){canvas{height:auto}}
+
+/* Strong contrast for word-rack letters. */
+.word-rack .tile{color:#a31524;background:linear-gradient(#fff0a2,#ffd05a);text-shadow:none}.word-rack .tile.missing{color:#a31524;background:#fff4bc}.word-rack .tile.matched{color:#a31524;background:linear-gradient(#fff0a2,#ffd05a)}
 </style></head><body>
 <header><div class="brand">words of life<span aria-hidden="true" style="color:#e24b9a"> ✳</span><small id="tagline"></small></div><label><span class="language-label" id="languageLabel">Idioma / Language</span><select id="language" aria-labelledby="languageLabel"><option value="es">Español</option><option value="en">English</option></select></label></header>
 <main><div class="intro"><div><div class="eyebrow" id="eyebrow"></div><h1 id="headline"></h1><p id="intro"></p></div><span class="badge" id="badge"></span></div>
