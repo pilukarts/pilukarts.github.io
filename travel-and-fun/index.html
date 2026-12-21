@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pilukarts Travel and Fun</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: #fff8e9;
+      color: #172f32;
+      font: 1.08rem/1.5 system-ui, sans-serif;
+    }
+    header, main, footer { width: min(90%, 1200px); margin: auto }
+    header, footer, nav, .languages { display: flex; align-items: center; flex-wrap: wrap }
+    header, footer { justify-content: space-between; gap: 1rem; padding: 1.25rem 0 }
+    header { border-bottom: 1px solid #172f3240 }
+    .logo { font: bold italic 2.45rem/.95 Georgia, serif; letter-spacing: -.07em }
+    .logo small { display: block; font: bold .66rem/1.7 system-ui; letter-spacing: .19em; text-align: center }
+    a { color: inherit; display: inline-flex; min-height: 44px; align-items: center; text-underline-offset: .25em }
+    a:focus-visible { outline: 3px solid #155e79; outline-offset: 4px }
+    nav { gap: clamp(1rem, 3vw, 3rem); font-size: .96rem; font-weight: 600 }
+    nav a { text-decoration: none }
+    nav a:hover, footer a:hover { text-decoration: underline }
+    .languages { border: 1px solid; border-radius: 2rem }
+    .languages a { width: 46px; justify-content: center; border-radius: 2rem; font-size: .86rem }
+    [aria-current] { color: white; background: #172f32 }
+    .hero { display: grid; grid-template-columns: 46% 54%; align-items: center; padding: 2.3rem 0 }
+    h1, h2, p { margin: 0 }
+    h1 { font: bold clamp(3rem, 6.7vw, 5.85rem)/.99 Georgia, serif; letter-spacing: -.065em }
+    h1 span, h1 em { display: block }
+    h1 em { color: #c33c2c }
+    .hero p { margin: 1.5rem 0; max-width: 39ch; text-wrap: pretty }
+    .hero img { display: block; width: 100%; height: auto; mix-blend-mode: darken; border-radius: 2rem }
+    .book {
+      background: #ffcb4b;
+      border: 2px solid;
+      border-radius: 3rem;
+      padding: .8rem 1.4rem;
+      font-weight: 750;
+      text-decoration: none;
+      box-shadow: 3px 4px #172f32;
+    }
+    .book::after { content: '↗'; margin-left: .85rem; font-size: 1.3rem }
+    .book:hover { background: #ffdb82 }
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem }
+    article { padding: clamp(1.25rem, 2.3vw, 2rem); background: #ffd1bb; border-radius: 1.5rem }
+    article:nth-child(2) { background: #f9e49f }
+    article:nth-child(3) { background: #bce3d6 }
+    h2 { font: bold 1.85rem/1.1 Georgia, serif; letter-spacing: -.045em; margin-bottom: .8rem }
+    article p { font-size: 1rem }
+    footer { padding-block: 2rem; font-size: .96rem }
+    @media (max-width: 850px) {
+      .services { grid-template-columns: 1fr }
+      .hero { grid-template-columns: 1fr 1fr }
+      nav > a { display: none }
+    }
+    @media (max-width: 660px) {
+      .hero { grid-template-columns: 1fr; text-align: center; padding: 2rem 0 1rem }
+      h1 { font-size: clamp(2.65rem, 12vw, 4.5rem) }
+      .hero p { margin: 1.1rem auto; font-size: 1rem }
+      .hero img { width: min(100%, 410px); margin: 1.4rem auto 0 }
+      footer { justify-content: center; text-align: center; gap: .3rem }
+      .logo { font-size: 2rem }
+      .book { font-size: 1rem }
+    }
+    article, .hero > div { min-width: 0; overflow-wrap: anywhere }
+    h2 { hyphens: auto }
+    html:lang(de) h1, html:lang(fr) h1 { font-size: clamp(2.1rem, 5.3vw, 4.65rem) }
+    @media (max-width: 660px) {
+      html:lang(de) h1, html:lang(fr) h1 { font-size: 10vw }
+      header { justify-content: center }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Pilukarts<small>TRAVEL AND FUN</small></div>
+    <nav aria-label="Navigation">
+      <a href="#art" data-es="Caricaturas" data-fr="Caricatures" data-de="Karikaturen">Caricatures</a>
+      <a href="#events" data-es="Eventos" data-fr="Événements" data-de="Events">Events</a>
+      <a href="#travel" data-es="Viajes" data-fr="Voyages" data-de="Reisen">Travel</a>
+      <div class="languages">
+        <a href="?lang=en" lang="en" aria-label="English" aria-current="page">EN</a>
+        <a href="?lang=es" lang="es" aria-label="Español">ES</a>
+        <a href="?lang=fr" lang="fr" aria-label="Français">FR</a>
+        <a href="?lang=de" lang="de" aria-label="Deutsch">DE</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>
+          <span data-es="Tu fiesta," data-fr="Votre fête," data-de="Dein Fest,">Your party,</span>
+          <span data-es="tu viaje," data-fr="votre voyage," data-de="deine Reise,">your trip,</span>
+          <em data-es="tu historia." data-fr="votre histoire." data-de="deine Geschichte.">your story.</em>
+        </h1>
+        <p data-es="Caricaturas en vivo, eventos y viajes a medida. Cuéntanos tu idea en una charla de 15 minutos por WhatsApp." data-fr="Caricatures en direct, organisation d’événements et voyages sur mesure. Parlez-nous de votre projet lors d’un échange de 15 minutes sur WhatsApp." data-de="Live-Karikaturen, Eventplanung und maßgeschneiderte Reisen. Erzähl uns in einem 15-minütigen WhatsApp-Chat von deiner Idee.">Live caricatures, event planning and tailor-made trips. Tell us your idea in a 15-minute WhatsApp chat.</p>
+        <a class="book" href="https://calendar.app.google/8oHBY7HjKmT2yimy6" data-es="Reservar una charla" data-fr="Prendre rendez-vous" data-de="Chat buchen">Book a chat</a>
+      </div>
+      <img src="pilukarts.webp" width="1254" height="1254" alt="">
+    </section>
+    <div class="services">
+      <article id="art">
+        <h2 data-es="Caricaturas en vivo" data-fr="Caricatures en direct" data-de="Live-Karikaturen">Live caricatures</h2>
+        <p data-es="Dibujamos a tus invitados en plena boda o fiesta. Cada uno se lleva su retrato y una anécdota que contar." data-fr="Nous croquons vos invités pendant votre mariage ou votre fête. Chacun repart avec son portrait et une anecdote à raconter." data-de="Wir zeichnen deine Gäste direkt auf deiner Hochzeit oder Feier. Alle nehmen ein Porträt und eine schöne Geschichte mit nach Hause.">We draw your guests at your wedding or party. Each guest takes home a portrait and a story to tell.</p>
+      </article>
+      <article id="events">
+        <h2 data-es="Organización de eventos" data-fr="Organisation d’événements" data-de="Eventplanung">Event planning</h2>
+        <p data-es="¿Quién viene y qué celebráis? Te ayudamos a organizar el día, desde la primera idea hasta la animación." data-fr="Qui sera là et que fêtez-vous ? Nous vous aidons à organiser la journée, des premières idées aux animations." data-de="Wer kommt und was feiert ihr? Wir helfen dir, den Tag zu planen – von der ersten Idee bis zum Unterhaltungsprogramm.">Who’s coming and what are you celebrating? We’ll help you plan the day, from the first idea to the entertainment.</p>
+      </article>
+      <article id="travel">
+        <h2 data-es="Viajes a medida" data-fr="Voyages sur mesure" data-de="Reisen nach Maß">Tailor-made trips</h2>
+        <p data-es="Te asesoramos para elegir destino y diseñamos paquetes originales para lunas de miel y despedidas de soltera o de soltero." data-fr="Nous vous aidons à choisir votre destination et préparons des séjours sur mesure pour les voyages de noces et les enterrements de vie de jeune fille ou de garçon." data-de="Wir beraten dich bei der Wahl des Reiseziels und stellen individuelle Reisepakete für Flitterwochen und Junggesellenabschiede zusammen.">We help you choose a destination and put together bespoke packages for honeymoons, hen parties and stag dos.</p>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <strong>Pilukarts Travel and Fun</strong>
+    <a href="https://wa.me/447961150579" data-es="Enviar una sugerencia por WhatsApp ↗" data-fr="Faire une suggestion sur WhatsApp ↗" data-de="Vorschlag per WhatsApp senden ↗">Send a suggestion on WhatsApp ↗</a>
+  </footer>
+  <script>
+    const language = new URLSearchParams(location.search).get('lang');
+    if (['es', 'fr', 'de'].includes(language)) {
+      document.documentElement.lang = language;
+      const labels = { es: 'Navegación', fr: 'Navigation principale', de: 'Hauptnavigation' };
+      document.querySelector('nav').setAttribute('aria-label', labels[language]);
+      document.querySelector('[aria-current]').removeAttribute('aria-current');
+      document.querySelector('a[lang="' + language + '"]').setAttribute('aria-current', 'page');
+      for (const element of document.querySelectorAll('[data-es]')) {
+        element.textContent = element.dataset[language];
+      }
+    }
+  </script>
+</body>
+</html>
